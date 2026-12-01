@@ -1,0 +1,69 @@
+
+[
+  {
+    "name": "Classic Summer T-Shirt",
+    "brand": "SummerWear",
+    "price": 450,
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Comfortable cotton t-shirt for everyday summer wear.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+    "category": "clothing",
+    "isFeatured": true
+  },
+  {
+    "name": "Casual Summer Shirt",
+    "brand": "StyleHub",
+    "price": 750,
+    "rating": 4.7,
+    "stock": 18,
+    "description": "Lightweight casual shirt for warm weather.",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c",
+    "category": "clothing",
+    "isFeatured": true
+  },
+  {
+    "name": "UV Protection Sunglasses",
+    "brand": "SunShade",
+    "price": 650,
+    "rating": 4.8,
+    "stock": 30,
+    "description": "Stylish sunglasses with UV protection.",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083",
+    "category": "accessories",
+    "isFeatured": true
+  },
+  {
+    "name": "Summer Sneakers",
+    "brand": "WalkEasy",
+    "price": 1200,
+    "rating": 4.6,
+    "stock": 15,
+    "description": "Lightweight sneakers for comfortable daily walking.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+    "category": "footwear",
+    "isFeatured": true
+  },
+  {
+    "name": "Lightweight Sandals",
+    "brand": "EasyStep",
+    "price": 550,
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Comfortable sandals designed for summer days.",
+    "image": "https://images.unsplash.com/photo-1562273138-f46be4ebdf33",
+    "category": "footwear",
+    "isFeatured": true
+  },
+  {
+    "name": "Daily Sun Protection Lotion",
+    "brand": "SunCare",
+    "price": 850,
+    "rating": 4.9,
+    "stock": 12,
+    "description": "Lightweight sun protection lotion for everyday use.",
+    "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8",
+    "category": "skincare",
+    "isFeatured": true
+  }
+]

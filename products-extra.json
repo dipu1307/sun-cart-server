@@ -1,0 +1,201 @@
+
+[
+  {
+    "name": "Oversized Summer T-Shirt",
+    "brand": "UrbanWear",
+    "price": 550,
+    "rating": 4.6,
+    "stock": 22,
+    "description": "Trendy oversized cotton t-shirt for comfortable summer styling.",
+    "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b",
+    "category": "clothing",
+    "isFeatured": false
+  },
+  {
+    "name": "Linen Casual Shirt",
+    "brand": "StyleHub",
+    "price": 950,
+    "rating": 4.8,
+    "stock": 14,
+    "description": "Breathable linen shirt perfect for hot summer days.",
+    "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157",
+    "category": "clothing",
+    "isFeatured": false
+  },
+  {
+    "name": "Printed Summer Shirt",
+    "brand": "FashionPoint",
+    "price": 680,
+    "rating": 4.5,
+    "stock": 19,
+    "description": "Colorful printed shirt for casual summer outings.",
+    "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10",
+    "category": "clothing",
+    "isFeatured": false
+  },
+  {
+    "name": "Cotton Polo T-Shirt",
+    "brand": "SummerWear",
+    "price": 620,
+    "rating": 4.7,
+    "stock": 16,
+    "description": "Classic cotton polo t-shirt with a comfortable fit.",
+    "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d",
+    "category": "clothing",
+    "isFeatured": false
+  },
+  {
+    "name": "Denim Summer Shorts",
+    "brand": "DenimCraft",
+    "price": 780,
+    "rating": 4.4,
+    "stock": 20,
+    "description": "Casual denim shorts designed for everyday summer comfort.",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b",
+    "category": "clothing",
+    "isFeatured": false
+  },
+  {
+    "name": "Classic Baseball Cap",
+    "brand": "SunShade",
+    "price": 350,
+    "rating": 4.5,
+    "stock": 28,
+    "description": "Lightweight baseball cap for everyday sun protection.",
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b",
+    "category": "accessories",
+    "isFeatured": false
+  },
+  {
+    "name": "Minimalist Wrist Watch",
+    "brand": "TimeCraft",
+    "price": 1450,
+    "rating": 4.6,
+    "stock": 10,
+    "description": "Minimalist wrist watch for casual everyday styling.",
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d",
+    "category": "accessories",
+    "isFeatured": false
+  },
+  {
+    "name": "Travel Crossbody Bag",
+    "brand": "CarryGo",
+    "price": 890,
+    "rating": 4.7,
+    "stock": 13,
+    "description": "Compact crossbody bag for summer trips and daily use.",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa",
+    "category": "accessories",
+    "isFeatured": false
+  },
+  {
+    "name": "Polarized Sunglasses",
+    "brand": "SunShade",
+    "price": 950,
+    "rating": 4.9,
+    "stock": 17,
+    "description": "Polarized sunglasses designed for bright sunny days.",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083",
+    "category": "accessories",
+    "isFeatured": false
+  },
+  {
+    "name": "Canvas Summer Shoes",
+    "brand": "WalkEasy",
+    "price": 1100,
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Lightweight canvas shoes for everyday summer activities.",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77",
+    "category": "footwear",
+    "isFeatured": false
+  },
+  {
+    "name": "Running Sports Shoes",
+    "brand": "ActiveStep",
+    "price": 1850,
+    "rating": 4.8,
+    "stock": 9,
+    "description": "Comfortable sports shoes for walking and running.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+    "category": "footwear",
+    "isFeatured": false
+  },
+  {
+    "name": "Casual Slip-On Shoes",
+    "brand": "EasyStep",
+    "price": 980,
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Easy-to-wear slip-on shoes for daily comfort.",
+    "image": "https://images.unsplash.com/photo-1520256862855-398228c41684",
+    "category": "footwear",
+    "isFeatured": false
+  },
+  {
+    "name": "Beach Flip Flops",
+    "brand": "BeachWalk",
+    "price": 300,
+    "rating": 4.3,
+    "stock": 35,
+    "description": "Lightweight flip flops for beach days and summer holidays.",
+    "image": "https://images.unsplash.com/photo-1562273138-f46be4ebdf33",
+    "category": "footwear",
+    "isFeatured": false
+  },
+  {
+    "name": "Aloe Vera Moisturizer",
+    "brand": "SkinCarePlus",
+    "price": 550,
+    "rating": 4.7,
+    "stock": 21,
+    "description": "Lightweight aloe vera moisturizer for daily skin hydration.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b",
+    "category": "skincare",
+    "isFeatured": false
+  },
+  {
+    "name": "Hydrating Face Wash",
+    "brand": "PureGlow",
+    "price": 420,
+    "rating": 4.5,
+    "stock": 24,
+    "description": "Gentle face wash for a refreshing daily skincare routine.",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03",
+    "category": "skincare",
+    "isFeatured": false
+  },
+  {
+    "name": "Vitamin C Face Serum",
+    "brand": "GlowCare",
+    "price": 1050,
+    "rating": 4.9,
+    "stock": 11,
+    "description": "Lightweight vitamin C serum for everyday skincare.",
+    "image": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19",
+    "category": "skincare",
+    "isFeatured": false
+  },
+  {
+    "name": "Refreshing Body Lotion",
+    "brand": "SunCare",
+    "price": 680,
+    "rating": 4.6,
+    "stock": 15,
+    "description": "Daily body lotion with a lightweight moisturizing formula.",
+    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b",
+    "category": "skincare",
+    "isFeatured": false
+  },
+  {
+    "name": "Daily Sunscreen Cream",
+    "brand": "SunCare",
+    "price": 750,
+    "rating": 4.8,
+    "stock": 20,
+    "description": "Lightweight sunscreen cream for everyday sun protection.",
+    "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8",
+    "category": "skincare",
+    "isFeatured": false
+  }
+]
