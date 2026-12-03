@@ -19,7 +19,7 @@ app.use(express.json());
 // MongoDB Connection
 async function connectToMongoDB() {
   try {
-    await client.connect();
+    // await client.connect();
 
     const db = client.db("suncart");
     categoryCollection = db.collection("categories");
